@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Rayeda! 🎉</title>
+  </head>
+  <link rel="stylesheet" href="style.css" />
+  <body>
+    <div class="float-element">🎂</div>
+    <div class="float-element">🎁</div>
+    <div class="float-element">🎉</div>
+    <div class="float-element">🎈</div>
+    <div class="float-element">🎊</div>
+    <div class="float-element">🍰</div>
+
+    <!-- Balloons -->
+    <div class="balloon" onclick="popBalloon(this)"></div>
+    <div class="balloon" onclick="popBalloon(this)"></div>
+    <div class="balloon" onclick="popBalloon(this)"></div>
+    <div class="balloon" onclick="popBalloon(this)"></div>
+    <div class="balloon" onclick="popBalloon(this)"></div>
+    <div class="balloon" onclick="popBalloon(this)"></div>
+    <div class="balloon" onclick="popBalloon(this)"></div>
+    <div class="balloon" onclick="popBalloon(this)"></div>
+
+    <!-- Music Control -->
+    <div class="music-control" id="musicControl" onclick="toggleMusic()">
+      🎵
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="birthdaySong" loop>
+      <source
+        src="HAPPY BIRTHDAY TO YOU  PIANO INSTRUMENTAL  BEST HAPPY BITHDAY MUSIC 2021.mp3"
+        type="audio/mpeg"
+      />
+    </audio>
+
+    <div class="container">
+      <!-- Welcome Section -->
+      <div id="welcomeSection">
+        <div class="welcome-text">🎂 Ada Yang Ulang Tahun Nih! 🎂</div>
+        <button class="welcome-btn" onclick="startCelebration()">
+          MULAI PERAYAAN! 🎉
+        </button>
+      </div>
+
+      <!-- Cake Section -->
+      <div id="cakeSection">
+        <div class="cake-container">
+          <div class="cake" onclick="blowCandle()">
+            <div class="cake-layer layer3">
+              <div class="candle">
+                <div class="flame" id="flame"></div>
+              </div>
+            </div>
+            <div class="cake-layer layer2"></div>
+            <div class="cake-layer layer1"></div>
+          </div>
+        </div>
+        <div class="instruction">🎂 Klik Kue Untuk Tiup Lilin! 🎂</div>
+      </div>
+
+      <!-- Main Section -->
+      <div id="mainSection">
+        <div class="photo-frame" onclick="spinPhoto()">
+          <div><img src="ara.jpg" alt="" /></div>
+        </div>
+
+        <h1>🎉 HAPPY BIRTHDAY 🎉</h1>
+        <div class="birthday-name">Rayeda Noor Leila</div>
+
+        <div class="message">
+          Selamat Ulang Tahun! 🎂<br />
+          Semoga Panjang Umur, Sehat Selalu,<br />
+          Dan Semua Impianmu Tercapai! 🌟<br />
+          Bahagia Selalu Di Hari Spesialmu! 🎈
+        </div>
+
+        <div class="from">Dari: Muhammad Ryan & Muhammad Rahman</div>
+
+        <div class="interactive-buttons">
+          <button class="btn" onclick="createFireworks()">
+            🎆 Kembang Api
+          </button>
+          <button class="btn" onclick="moreConfetti()">🎊 Confetti!</button>
+          <button class="btn" onclick="changeTheme()">🎨 Ganti Tema</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
